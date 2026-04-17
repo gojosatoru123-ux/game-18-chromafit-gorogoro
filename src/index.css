@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background-color: #f8fafc; /* slate-50 */
+  color: #334155; /* slate-700 */
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Beautiful dotted background pattern */
+.bg-dots {
+  background-image: radial-gradient(#cbd5e1 2px, transparent 2px);
+  background-size: 24px 24px;
+}
+
+/* Gives blocks a tactile, 3D candy/plastic tile look */
+.block-shadow {
+  box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.4), 
+              inset 0 -4px 0 rgba(0, 0, 0, 0.2), 
+              0 4px 8px rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+}
+
+/* Screen shake animation for big clears */
+@keyframes shake {
+  0%, 100% { transform: translate(0, 0) rotate(0deg); }
+  20% { transform: translate(-4px, 3px) rotate(-1deg); }
+  40% { transform: translate(4px, -3px) rotate(1deg); }
+  60% { transform: translate(-4px, -3px) rotate(-1deg); }
+  80% { transform: translate(4px, 3px) rotate(1deg); }
+}
+
+.animate-shake {
+  animation: shake 0.4s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+
